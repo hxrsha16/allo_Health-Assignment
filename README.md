@@ -114,19 +114,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - Allow patients to reschedule or cancel their appointments.
 - Real-time queue updates using WebSockets.
 
----
-
-## **Video Demonstration**
-
-[**https://youtu.be/QJx6WACe6eM**]
-
----
-
-## **Contributing**
-Feel free to contribute to the project by submitting issues or creating pull requests.
-
----
-
-## **Contact**
-For any inquiries or issues, reach out at: **gn86923@gamil.com**
 
